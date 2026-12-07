@@ -18,8 +18,8 @@ to make them easy to understand and maintain,
 using GitHub for version control and documentation management.  
   
 # Coding Style  
-[LINK_EN](docs/coding_style.en.md)  
-[LINK KR](docs/coding_style.kr.md)  
+
+[Coding Style(EN)](docs/coding_style.en.md) | [Coding Style(KR)](docs/coding_style.kr.md)    
   
 🖐️Currently being written or revised
 
