@@ -1,6 +1,8 @@
 
 <p align="center">⚠️Please note that this content has been translated using AI.⚠️</p>
 
+[한국어 (Korean)](README.KR.md)  
+
 # What is BareLoop?
 
 **Bare-metal (Non-OS Superloop Framework)**  
