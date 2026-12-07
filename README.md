@@ -2,7 +2,7 @@
 ⚠️Please excuse my English, as I used a translation tool to write this.⚠️   
 # BareLoop  
 Bare-metal (Non-OS Superloop Framework)
-BareLoop is a lightweight embedded software framework designed for bare-metal (non-OS) systems. 
+BareLoop is a lightweight embedded software framework designed for bare-metal (non-OS) systems.   
 It provides a structured superloop execution model with essential runtime utilities for efficient and maintainable embedded application development.
 
   
